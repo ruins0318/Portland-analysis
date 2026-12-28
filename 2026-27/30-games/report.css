@@ -1,0 +1,220 @@
+.report {
+  max-width: 1080px;
+}
+.report .crumb {
+  margin-top: 24px;
+}
+.report-hero {
+  margin-top: 14px;
+  padding-bottom: 28px;
+}
+.report-hero h1 {
+  font-size: clamp(32px, 5.2vw, 57px);
+}
+.report-hero p {
+  max-width: 62ch;
+}
+.report-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid #515151;
+  margin: 28px 0 0;
+  padding-top: 16px;
+  gap: 16px;
+}
+.report-kpis div + div {
+  border-left: 1px solid #515151;
+  padding-left: 16px;
+}
+.report-kpis dt {
+  color: #ccc;
+  font-size: 12px;
+}
+.report-kpis dd {
+  margin: 0;
+  font-size: clamp(24px, 4vw, 38px);
+  font-weight: 850;
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+.report-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 19px;
+  margin: 0 0 34px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+}
+.report-nav a {
+  font-weight: 700;
+}
+.report a:hover {
+  color: var(--accent);
+}
+.report-section {
+  margin: 0 0 46px;
+  min-width: 0;
+}
+.report-section h2 {
+  border-top: 3px solid var(--text);
+  padding-top: 14px;
+  margin: 0 0 13px;
+  font-size: clamp(23px, 3.7vw, 34px);
+  letter-spacing: -.045em;
+  line-height: 1.32;
+}
+.report-section h3 {
+  margin: 28px 0 8px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+.report-section p, .report-section ul, .report-section ol {
+  max-width: 76ch;
+  margin-block: 11px;
+}
+.report-section li + li {
+  margin-top: 9px;
+}
+.report-section p a, .report-section li a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.figure-note, .report-section .figure-note {
+  font-size: 13px;
+  color: var(--muted);
+}
+.table-scroll {
+  overflow-x: auto;
+  margin: 18px 0;
+  background: var(--panel);
+  border-block: 1px solid var(--line);
+}
+.table-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 14px/1.5 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.report-table caption {
+  padding: 12px 13px;
+  text-align: left;
+  font-weight: 800;
+}
+.report-table th, .report-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 9px 13px;
+  white-space: nowrap;
+  text-align: right;
+}
+.report-table thead th {
+  background: var(--soft);
+  font-size: 12px;
+}
+.report-table th:first-child {
+  text-align: left;
+}
+.report-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.report-table tbody tr:target > * {
+  background: var(--soft);
+}
+.report-table td a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.margin-chart {
+  margin: 20px 0;
+  padding: 14px 15px 12px;
+  background: var(--panel);
+  border-block: 1px solid var(--line);
+}
+.margin-chart figcaption {
+  font-weight: 800;
+}
+.margin-grid {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 3px;
+  margin-top: 12px;
+}
+.margin-item {
+  display: block;
+  text-align: center;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+.margin-item:hover .margin-plot, .margin-item:focus-visible .margin-plot {
+  background: var(--soft);
+}
+.margin-plot {
+  display: block;
+  position: relative;
+  height: 134px;
+  background: linear-gradient(to bottom, transparent 29px, var(--line) 29px 30px, transparent 30px);
+}
+.margin-mark {
+  position: absolute;
+  left: 50%;
+  translate: -50% 0;
+  width: min(62%, 28px);
+  height: var(--bar-height);
+  background: var(--accent);
+}
+.margin-item.win .margin-mark {
+  bottom: 105px;
+  background: #197956;
+}
+html[data-theme=dark] .margin-item.win .margin-mark {
+  background: #5ab490;
+}
+.margin-item.loss .margin-mark {
+  top: 30px;
+}
+.margin-item strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--text);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+@media(max-width: 520px) {
+  .report-hero {
+    padding-inline: 17px;
+  }
+  .report-kpis {
+    gap: 7px;
+  }
+  .report-kpis div + div {
+    padding-left: 7px;
+  }
+  .report-kpis dt {
+    min-height: 2.8em;
+    line-height: 1.4;
+  }
+  .report-kpis dd {
+    font-size: clamp(16px, 5vw, 24px);
+    white-space: nowrap;
+  }
+  .report-table th, .report-table td {
+    padding-inline: 9px;
+  }
+  .margin-chart {
+    padding-inline: 6px;
+  }
+  .margin-chart figcaption {
+    padding-inline: 7px;
+  }
+  .margin-item {
+    font-size: 9px;
+  }
+  .margin-item strong {
+    font-size: 11px;
+  }
+}
