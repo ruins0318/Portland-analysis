@@ -1,5 +1,158 @@
 [
   {
+    "id": "2026-12-16-nori-_jMWLC-qs5g",
+    "season": "2026-27",
+    "date": "2026-12-16",
+    "opponent": "덴버 너기츠",
+    "opponentCode": "DEN",
+    "result": "",
+    "person": "마이카 노리 감독",
+    "personEn": "Micah Nori",
+    "kind": "coach",
+    "format": "기자회견",
+    "title": "마이카 노리 감독 경기 후 인터뷰",
+    "source": "YouTube",
+    "videoUrl": "https://youtu.be/_jMWLC-qs5g",
+    "videoId": "_jMWLC-qs5g",
+    "tags": [],
+    "intro": "",
+    "sourceUrl": "https://mania.kr/g2/bbs/board.php?bo_table=nbatalk&wr_id=27084333",
+    "questions": [
+      {
+        "time": "0:01",
+        "question": "2쿼터 흐름",
+        "answer": "선수 교체 이후 초반에 잡은 리드를 잃었다고 설명했다."
+      },
+      {
+        "time": "0:33",
+        "question": "경기 중 충돌",
+        "answer": "초반부터 과열된 경기에서 모란트가 발에 차였다고 느낀 일이 충돌로 번졌다고 봤다."
+      },
+      {
+        "time": "1:15",
+        "question": "벤치 경기력",
+        "answer": "교체 이후 외곽 수비가 느슨해졌고, 후반에는 파울로 상대에게 자유투를 많이 줘 추격이 어려웠다고 짚었다."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-16-morant-0liMkSAjNYE",
+    "season": "2026-27",
+    "date": "2026-12-16",
+    "opponent": "덴버 너기츠",
+    "opponentCode": "DEN",
+    "result": "",
+    "person": "자 모란트",
+    "personEn": "Ja Morant",
+    "kind": "player",
+    "format": "경기 후 인터뷰",
+    "title": "자 모란트 경기 후 인터뷰",
+    "source": "YouTube",
+    "videoUrl": "https://youtu.be/0liMkSAjNYE",
+    "videoId": "0liMkSAjNYE",
+    "tags": [],
+    "intro": "",
+    "sourceUrl": "https://mania.kr/g2/bbs/board.php?bo_table=nbatalk&wr_id=27084333",
+    "questions": [
+      {
+        "time": "0:00",
+        "question": "상대의 의도",
+        "answer": "고의였는지는 상대에게 물어볼 일이라고 답했다."
+      },
+      {
+        "time": "0:05",
+        "question": "몸싸움이 시작된 상황",
+        "answer": "서로 잡아당겼고 상대가 자신의 뒤통수를 잡으려 했다고 설명했다."
+      },
+      {
+        "time": "0:22",
+        "question": "충돌 직후",
+        "answer": "감독과 이야기를 나눴고 진정하라는 말을 들었다고 했다."
+      },
+      {
+        "time": "0:35",
+        "question": "충돌에 대한 입장",
+        "answer": "자신에게는 이미 지나간 일이라고 답했다."
+      },
+      {
+        "time": "0:45",
+        "question": "4연패와 팀 분위기",
+        "answer": "다음 플레이에 집중하면서 자신감과 수비 집중력을 되찾아야 한다고 말했다."
+      },
+      {
+        "time": "1:12",
+        "question": "팀이 보완할 점",
+        "answer": "함께 훈련할 시간이 부족해도 비디오 미팅과 슛어라운드에서 해결책을 찾아야 한다고 봤다."
+      },
+      {
+        "time": "1:42",
+        "question": "상대와 나눈 대화",
+        "answer": "발로 찬 이유를 물었고, 자신도 스크린으로 상대를 다치게 할 의도는 없었다고 설명했다."
+      }
+    ]
+  },
+  {
+    "id": "2026-12-13-nori-3y7KX7GIVAg",
+    "season": "2026-27",
+    "date": "2026-12-13",
+    "opponent": "애틀랜타 호크스",
+    "opponentCode": "ATL",
+    "result": "",
+    "person": "마이카 노리 감독",
+    "personEn": "Micah Nori",
+    "kind": "coach",
+    "format": "기자회견",
+    "title": "마이카 노리 감독 경기 후 인터뷰",
+    "source": "YouTube",
+    "videoUrl": "https://youtu.be/3y7KX7GIVAg",
+    "videoId": "3y7KX7GIVAg",
+    "tags": [],
+    "intro": "",
+    "sourceUrl": "https://mania.kr/g2/bbs/board.php?bo_table=nbatalk&wr_id=27034333",
+    "questions": [
+      {
+        "time": "0:00",
+        "question": "2쿼터에 달라진 경기 흐름",
+        "answer": "애틀랜타 벤치가 템포를 높이자 수비 복귀가 늦었고, 턴오버와 파울이 겹쳤다고 봤다."
+      },
+      {
+        "time": "1:17",
+        "question": "잘 풀리던 공격과 수비",
+        "answer": "픽앤롤에서 얻던 수적 우위를 계속 활용할 수 있었고, 수비에서는 과도한 도움 수비로 외곽을 내줬다고 설명했다."
+      },
+      {
+        "time": "2:40",
+        "question": "켄트 선발과 시소코의 역할",
+        "answer": "시소코가 벤치에서 수비 강도와 에너지를 더할 수 있도록 조합을 바꿨다고 밝혔다."
+      },
+      {
+        "time": "3:26",
+        "question": "스크린 수비",
+        "answer": "특정 라인업을 오래 쓴 데 따른 피로와 스크린 대처를 짚었다."
+      },
+      {
+        "time": "4:38",
+        "question": "선수 네 명이 코트에 남은 상황",
+        "answer": "작전판을 확인한 뒤 교체를 잘못 지시한 자신의 실수였다고 답했다."
+      },
+      {
+        "time": "5:04",
+        "question": "선수들의 감정 관리",
+        "answer": "앞선 플레이의 답답함이 다음 판단에 영향을 줄 때 타임아웃이나 교체로 개입할 수 있다고 설명했다."
+      },
+      {
+        "time": "6:15",
+        "question": "최근 턴오버 증가",
+        "answer": "릴라드와 할러데이가 없을 때 상대 수비가 좁게 서는 만큼, 패스를 더 빨리 내줘야 한다고 봤다."
+      },
+      {
+        "time": "7:43",
+        "question": "카마라의 4쿼터 3점슛",
+        "answer": "스몰 라인업에서 카마라를 코너에 두고 골밑을 공략한 뒤 패스를 빼줬다고 설명했다."
+      }
+    ]
+  },
+  {
     "id": "2026-12-06-nori-TOOFwG_M5BI",
     "season": "2026-27",
     "date": "2026-12-06",
