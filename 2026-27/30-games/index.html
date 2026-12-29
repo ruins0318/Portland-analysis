@@ -149,7 +149,6 @@
 </table>
 </div>
 <p>아브디야의 캐치 앤 슛 3점 성공률은 <strong>43.8%에서 23.1%</strong>로 떨어졌다. 팀은 아브디야가 코트에 없을 때 더 고전했다. 그 시간의 팀 3점 성공률은 첫 20경기 33.1%(120/363), 다음 10경기 22.2%(22/99)였다. 다음 10경기 중 아브디야가 뛰는 동안에는 34.6%(122/353)였고, 2·3쿼터에서도 출전 여부에 따라 비슷한 차이가 났다. <a href="#rotations">2·3쿼터 교체 기록</a></p>
-<p>가장 가까운 수비수가 약 1.8m(6피트) 이상 떨어졌을 때도 성공률은 37.3%에서 33.6%로 내려갔다. 거리 기록이 있는 3점은 첫 20경기 875개 중 814개, 다음 10경기 452개 중 451개였다. 두 수치는 거리 기록이 있는 슛끼리 비교한 결과다.</p>
 <p>릴라드가 뛴 첫 18경기의 팀 3점 성공률은 36.5%(285/781), 이후 결장한 12경기는 30.8%(168/546)였다. <a href="../../deep-dive/lillard-out-3pt/index.html">릴라드 결장 전후 3점 심층 분석</a> · <a href="https://www.nba.com/stats/players/catch-shoot?Season=2026-27&amp;DateFrom=12%2F01%2F2026&amp;DateTo=12%2F23%2F2026&amp;TeamID=1610612757">NBA 선수별 캐치 앤 슛</a></p>
 <details class="analysis-method">
   <summary>슛 종류와 선수가 바뀐 영향은 어떻게 계산했나</summary>
@@ -157,11 +156,61 @@
   <p>캐치 앤 슛 336개에 초반 성공률을 적용하면 약 120개가 들어갈 수치였다. 실제로는 102개가 들어갔다. 선수별로 계산한 팀 전체 3점은 약 160개였고, 실제 성공은 144개였다. 초반 성공률을 기준으로 보면 아브디야는 약 10개, 클링언과 할러데이는 약 5개씩 덜 넣었다. 카마라와 헨더슨은 각각 약 10개, 6개를 더 넣었다.</p>
   <p class="figure-note">첫 20경기에 3점을 시도한 기록이 없는 선수의 시도 1회에는 팀의 첫 20경기 성공률을 적용했다.</p>
 </details>
-<h3>슛클락 구간별 3점 성공률</h3>
-<div class="table-scroll" role="region" tabindex="0" aria-label="3점 시도 슛클락 구간별 비교">
+<h3>오픈 3점도 덜 들어갔다</h3>
+<p>NBA는 슛을 던질 때 가장 가까운 수비수까지의 거리를 네 구간으로 나눈다. 수비수가 4피트(약 1.2m) 이상 떨어진 오픈 슛을 합치면 포틀랜드의 3점 성공률은 <strong>36.4%에서 32.5%</strong>로 떨어졌다. 수비수가 4피트 안에 있던 슛은 24.7%에서 23.8%로 변화 폭이 작았다.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="가장 가까운 수비수 거리별 3점 비교">
+<table class="report-table defender-distance">
+  <caption>수비수 거리별 3점 성공률 <small>성공률 아래는 성공 / 시도</small></caption>
+  <thead><tr><th scope="col">수비수 거리</th><th scope="col">첫 20경기</th><th scope="col">21~30경기</th><th scope="col">변화</th></tr></thead>
+  <tbody>
+    <tr>
+      <th scope="row">바짝 붙은 수비 <small>0~2피트</small></th>
+      <td><strong>20.0%</strong><small>2 / 10</small></td>
+      <td><strong>0.0%</strong><small>0 / 2</small></td>
+      <td>−20.0%p</td>
+    </tr>
+    <tr>
+      <th scope="row">가까운 수비 <small>2~4피트</small></th>
+      <td><strong>25.4%</strong><small>18 / 71</small></td>
+      <td><strong>25.0%</strong><small>10 / 40</small></td>
+      <td>−0.4%p</td>
+    </tr>
+    <tr>
+      <th scope="row">오픈 <small>4~6피트</small></th>
+      <td><strong>35.3%</strong><small>112 / 317</small></td>
+      <td><strong>31.0%</strong><small>54 / 174</small></td>
+      <td>−4.3%p</td>
+    </tr>
+    <tr>
+      <th scope="row">와이드 오픈 <small>6피트 이상</small></th>
+      <td><strong>37.3%</strong><small>155 / 416</small></td>
+      <td><strong>33.6%</strong><small>79 / 235</small></td>
+      <td>−3.6%p</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <th scope="row">붙은 수비 합계 <small>4피트 미만</small></th>
+      <td><strong>24.7%</strong><small>20 / 81</small></td>
+      <td><strong>23.8%</strong><small>10 / 42</small></td>
+      <td>−0.9%p</td>
+    </tr>
+    <tr>
+      <th scope="row">오픈·와이드 오픈 합계 <small>4피트 이상</small></th>
+      <td><strong>36.4%</strong><small>267 / 733</small></td>
+      <td><strong>32.5%</strong><small>133 / 409</small></td>
+      <td>−3.9%p</td>
+    </tr>
+  </tfoot>
+</table>
+</div>
+<p>거리 기록이 있는 슛 중 오픈이나 와이드 오픈은 두 기간 모두 약 90%였다. 가장 가까이 붙은 수비를 상대한 3점은 첫 20경기 10개, 다음 10경기 2개라 성공률이 크게 출렁일 수 있다.</p>
+<p class="figure-note">캐치 앤 슛과 풀업을 포함한 팀 전체 3점이다. 거리 기록이 있는 슛은 첫 20경기 875개 중 814개, 다음 10경기 452개 중 451개다. 성공률 변화는 반올림 전 수치로 계산했다.</p>
+<h3>샷클락 구간별 3점 성공률</h3>
+<div class="table-scroll" role="region" tabindex="0" aria-label="3점 시도 샷클락 구간별 비교">
 <table class="report-table">
-  <caption>슛클락 구간별 3점 성공 / 시도와 성공률</caption>
-  <thead><tr><th scope="col">슛클락 잔여 시간</th><th scope="col">첫 20경기</th><th scope="col">21~30경기</th></tr></thead>
+  <caption>샷클락 구간별 3점 성공 / 시도와 성공률</caption>
+  <thead><tr><th scope="col">샷클락 잔여 시간</th><th scope="col">첫 20경기</th><th scope="col">21~30경기</th></tr></thead>
   <tbody>
     <tr><th scope="row">24~15초</th><td>100/282 · 35.5%</td><td>51/134 · 38.1%</td></tr>
     <tr><th scope="row">15~7초</th><td>161/453 · 35.5%</td><td>64/228 · 28.1%</td></tr>
@@ -171,7 +220,7 @@
 </table>
 </div>
 <p>다음 10경기의 3점 중 절반은 공격 시간이 <strong>15~7초 남았을 때</strong> 나왔다. 이때 성공률은 35.5%에서 28.1%로 떨어졌다. 공격 시간이 4초 이하로 남았을 때도 성공률은 36.8%에서 21.2%로 떨어졌다. 이때 던진 슛의 비중은 7.8%에서 7.3%로 조금 줄었다.</p>
-<p class="figure-note">팀의 모든 3점 유형을 포함했다. 슛클락이 기록된 3점은 첫 20경기 875개 중 874개, 다음 10경기 452개 중 451개였다.</p>
+<p class="figure-note">팀의 모든 3점 유형을 포함했다. 샷클락이 기록된 3점은 첫 20경기 875개 중 874개, 다음 10경기 452개 중 451개였다.</p>
 </section>
 <section class="report-section" id="defense">
 <h2>수비는 버텼고, 리바운드에서 기회를 내줬다</h2>
@@ -669,7 +718,7 @@
 </section>
 <section class="report-section" id="sources">
 <h2>자료와 집계 기준</h2>
-<ul><li>정규시즌 개막전인 현지 10월 21일부터 12월 23일 보스턴전까지다. 첫 20경기는 11월 29일 뉴올리언스전에서 끝난다. 12월 5일 멤피스전은 NBA 컵 8강이자 정규시즌 기록에 포함되는 경기다. <a href="https://www.nba.com/blazers/schedule?SeasonType=002">NBA 공식 일정</a> · <a href="../20-games/index.html">첫 20경기 분석</a></li><li>포틀랜드 수집기 v4로 NBA Stats 팀·선수 로그, 리그 로그, Advanced, Four Factors, 슈팅 트래킹, 라인업·온오프, 클러치와 플레이바이플레이를 받았다. 리그 449경기의 양 팀 기록을 경기 ID로 연결했고 포틀랜드 30경기의 최종 점수와 쿼터 합계를 대조했다. <a href="https://www.nba.com/stats/teams/advanced?Season=2026-27&amp;SeasonType=Regular%20Season&amp;DateTo=12%2F23%2F2026">NBA Stats 팀 Advanced</a> · <a href="https://www.nba.com/stats/help/glossary">NBA 통계 용어집</a></li><li>레이팅은 NBA의 100포제션당 득실점이다. eFG%는 3점 성공에 0.5개 가중치를 주며, TS%는 3점과 자유투를 함께 반영한 득점 효율이다. 선수 표의 평균은 개인 출전 경기 기준이고 팀 평균은 모든 해당 경기 기준이다. 상대 SRS는 12월 23일까지 리그 로그의 경기당 득실차와 상대 SRS를 함께 풀어 구했다. 두 구간에 같은 기준일을 적용하고 반복 대진은 경기별로 반영했다.</li><li>팀과 일반 슈팅 트래킹의 3점 합계는 30경기 453/1,327로 일치했다. 슛클락과 수비수 거리 세부표에는 미분류 시도가 있다. 21~30경기 라인업 기본표의 합계는 490분, 1,056득점, −65점으로 팀 로그와 일치했다.</li><li>경기별 교체는 NBA 공식 선발 명단과 플레이바이플레이의 교체·선수 이벤트로 복원했다. 자유투 도중 교체가 기록된 경우 해당 시각 교체 전 조합에 자유투를 배정해 공식 득실차와 맞췄다. 포틀랜드는 30경기 선수별 득실차가 일치했고, 출전 시간 차이는 선수당 0.5초 이하였다. 상대는 21~30경기 가운데 미네소타전에서 두 선수의 득실차가 각 1점 차이였으며, 경기별 교체표는 포틀랜드 5인 조합으로 집계했다. 12분당 득실차는 시간 기준이며 100포제션 기준 넷 레이팅과 단위가 다르다. 첫 20경기 아브디야 오프코트에는 두 미출전 경기도 포함한다.</li><li>선수 얼굴 사진은 기존 <a href="../20-games/index.html">20경기 보고서</a>에 사용된 프로필 이미지를 재사용했다.</li><li>상대팀 로고는 <a href="https://www.nba.com/teams">NBA 공식 구단 이미지</a>를 사용했다.</li></ul>
+<ul><li>정규시즌 개막전인 현지 10월 21일부터 12월 23일 보스턴전까지다. 첫 20경기는 11월 29일 뉴올리언스전에서 끝난다. 12월 5일 멤피스전은 NBA 컵 8강이자 정규시즌 기록에 포함되는 경기다. <a href="https://www.nba.com/blazers/schedule?SeasonType=002">NBA 공식 일정</a> · <a href="../20-games/index.html">첫 20경기 분석</a></li><li>포틀랜드 수집기 v4로 NBA Stats 팀·선수 로그, 리그 로그, Advanced, Four Factors, 슈팅 트래킹, 라인업·온오프, 클러치와 플레이바이플레이를 받았다. 리그 449경기의 양 팀 기록을 경기 ID로 연결했고 포틀랜드 30경기의 최종 점수와 쿼터 합계를 대조했다. <a href="https://www.nba.com/stats/teams/advanced?Season=2026-27&amp;SeasonType=Regular%20Season&amp;DateTo=12%2F23%2F2026">NBA Stats 팀 Advanced</a> · <a href="https://www.nba.com/stats/help/glossary">NBA 통계 용어집</a></li><li>레이팅은 NBA의 100포제션당 득실점이다. eFG%는 3점 성공에 0.5개 가중치를 주며, TS%는 3점과 자유투를 함께 반영한 득점 효율이다. 선수 표의 평균은 개인 출전 경기 기준이고 팀 평균은 모든 해당 경기 기준이다. 상대 SRS는 12월 23일까지 리그 로그의 경기당 득실차와 상대 SRS를 함께 풀어 구했다. 두 구간에 같은 기준일을 적용하고 반복 대진은 경기별로 반영했다.</li><li>팀과 일반 슈팅 트래킹의 3점 합계는 30경기 453/1,327로 일치했다. 샷클락과 수비수 거리 세부표에는 미분류 시도가 있다. 21~30경기 라인업 기본표의 합계는 490분, 1,056득점, −65점으로 팀 로그와 일치했다.</li><li>경기별 교체는 NBA 공식 선발 명단과 플레이바이플레이의 교체·선수 이벤트로 복원했다. 자유투 도중 교체가 기록된 경우 해당 시각 교체 전 조합에 자유투를 배정해 공식 득실차와 맞췄다. 포틀랜드는 30경기 선수별 득실차가 일치했고, 출전 시간 차이는 선수당 0.5초 이하였다. 상대는 21~30경기 가운데 미네소타전에서 두 선수의 득실차가 각 1점 차이였으며, 경기별 교체표는 포틀랜드 5인 조합으로 집계했다. 12분당 득실차는 시간 기준이며 100포제션 기준 넷 레이팅과 단위가 다르다. 첫 20경기 아브디야 오프코트에는 두 미출전 경기도 포함한다.</li><li>선수 얼굴 사진은 기존 <a href="../20-games/index.html">20경기 보고서</a>에 사용된 프로필 이미지를 재사용했다.</li><li>상대팀 로고는 <a href="https://www.nba.com/teams">NBA 공식 구단 이미지</a>를 사용했다.</li></ul>
 </section>
 <footer class="footer"><b>RIP CITY ANALYTICS</b><p>2026.12.29 KST 업데이트 · 포틀랜드 트레일블레이저스 독립 팬 분석</p></footer>
 </main>
